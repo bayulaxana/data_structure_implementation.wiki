@@ -1,6 +1,6 @@
 ## Fungsi Tersedia
 
-### **`slist_init()`**
+### **slist_init()**
 ```c
 void slist_init(SinglyList *list);
 ```
