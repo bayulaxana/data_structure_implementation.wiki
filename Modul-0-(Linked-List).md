@@ -56,7 +56,7 @@ img
 
 
 
-## Implementasi ADT: `**SinglyList**`
+## Implementasi ADT: **`SinglyList`**
 
 Representasi dan Implementasi yang dijelaskan dalam modul ini adalah **Singly Linked List** yang menyimpan tipe data int. Representasi akan dibawa ke dalam bentuk Abstract Data Type (ADT) yang nantinya akan menjadi tipe data baru bernama SinglyList.
 
