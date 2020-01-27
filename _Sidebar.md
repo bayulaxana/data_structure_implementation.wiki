@@ -1,60 +1,23 @@
-### Navigasi
-----
+## Navigasi
 
 **Home**
 
 **Modul 0**
-- Review Pointer & Alokasi Dinamis
-- Pengenalan Struktur Data
-- Pengenalan Abstract Data Type (ADT)
-- Notasi "Big-O"
-- Jenis Struktur Data
+- [Pengenalan Struktur Data] (https://github.com/bayulaxana/data_structure_implementation/wiki/Modul-0)
+- [Dynamic Array] (https://github.com/bayulaxana/data_structure_implementation/wiki/Modul-0-(Dynamic-Array))
+- [Linked List] (https://github.com/bayulaxana/data_structure_implementation/wiki/Modul-0-(Linked-List))
 
-**Modul 1**
-- Dynamic Array
-- Linked List
-- Stack
-- Queue
-- Priority Queue (Linked List)
+**Modul **
+[BELUM TERSEDIA]
 
-**Modul 2**
-- Pengenalan "Tree"
-- Binary Tree
-- Binary Search Tree
-- Operasi pada BST
-- Traversal pada BST
+**Modul **
+[BELUM TERSEDIA]
 
-**Alternatif jika ada Hash Table**
+**Modul **
+[BELUM TERSEDIA]
 
-Modul 2 (Hash Table)
+**Modul **
+[BELUM TERSEDIA]
 
-Modul 3 (BST dan AVL-Tree)
-
-**Modul 3**
-- Self-Balancing BST
-- Binary Tree Rotation
-- AVL Tree
-- Operasi pada AVL Tree
-
-**Modul 4**
-- Melangkah menuju C++
-- Library Container STL
-- std::array
-- std::vector
-- std::list
-- std::stack
-- std::queue
-- std::priority_queue
-- std::set
-- std::map
-- Lain-lain
-- std::string
-- std::pair
-- std::sort
-- std::reverse
-
-**Modul 5**
-- Pengenalan Graf
-- Representasi Graf
-- Traversal pada Graf
-- Aplikasi Graf
+**Modul **
+[BELUM TERSEDIA]
