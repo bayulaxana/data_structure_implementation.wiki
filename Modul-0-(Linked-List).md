@@ -17,7 +17,7 @@ Sebelum masuk kepada definisi, terdapat istilah yang sering digunakan dalam mend
 
 Contoh ilustrasi sebuah node dalam linked list.
 
-img
+![](img/m0-3.png)
 
 **Karakteristik**
 
@@ -27,30 +27,41 @@ Linked list merupakan struktur data yang bersifat **dinamis**, yang artinya ukur
 
 Linked list dapat diilustrasikan sebagai kumpulan node yang saling terhubung secara sekuensial membentuk rangkaian secara berurutan. Misalkan, terdapat list 𝐴 dengan kumpulan data 𝐴 = [2,3,6,11,13].
 
-img
+![](img/m0-4.png)
 
 ## Operasi Dasar
 
 - **isEmpty** - untuk memeriksa apakah list kosong atau tidak.
-    x
 - **pushBack** - operasi untuk menambahkan data baru dari belakang list.
-    x
+
+    ![](img/m0-5.png)
+
 - **pushFront** - operasi untuk menambahkan data baru dari depan list.
-    x
+
+    ![](img/m0-6.png)
+
 - **insertAt** - operasi untuk menambahkan data baru pada posisi yang diinginkan.
-    x
+
+    ![](img/m0-7.png)
+
 - **back** - untuk memperoleh data yang berada pada paling belakang.
-    x
+
 - **front** - untuk memperoleh data yang berada pada paling depan.
-    x
-- **getAt** - 
-    x
+
+- **getAt** - untuk mendapatkan data pada posisi tertentu.
+
 - **popBack** - operasi untuk menghapus data yang berada pada paling belakang.
-    x
+
+    ![](img/m0-8.png)
+
 - **popFront** - operasi untuk menghapus data yang berada pada paling depan.
-    x
+
+    ![](img/m0-9.png)
+
 - **remove(x)** - untuk menghapus data tertentu pertama pada list.
-    x
+
+    ![](img/m0-10.png)
+
 
 ## Variasi Linked List
 
@@ -60,7 +71,7 @@ img
 
 Representasi dan Implementasi yang dijelaskan dalam modul ini adalah **Singly Linked List** yang menyimpan tipe data int. Representasi akan dibawa ke dalam bentuk Abstract Data Type (ADT) yang nantinya akan menjadi tipe data baru bernama SinglyList.
 
-img
+![](img/m0-11.png)
 
 Dalam implementasi ini, kompleksitas waktunya adalah :
 

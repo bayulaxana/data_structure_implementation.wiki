@@ -12,14 +12,14 @@ Dynamic Array biasanya diimplementasikan menggunakan Static Array dengan kapasit
 
 Misalkan, kapasitas awalnya adalah 2 dan sudah diisi dengan dua elemen yakni 6 dan 5. Ketika hendak mengisi lagi elemen 3, dapat dilihat bahwa kapasitas array sudah penuh.
 
-img
+![](img/m0-1.png)
 
 Jika kapasitas array sudah penuh, maka akan mengalokasikan array baru dengan ukuran 2 kali ukuran awal, kemudian menyalin data dari array lama ke array baru. Array barulah yang akan digunakan. Disini, array terbagi menjadi dua area:
 
 - **_Logical Size_** adalah area array yang dapat diakses.
 - **_Capacity_** adalah ukuran array yang sebenarnya. Area diluar logical size seharusnya tidak dapat diakses.
 
-img
+![](img/m0-2.png)
 
 > Catatan : Dynamic Array berbeda dengan array yang dialokasikan secara dinamis.
 
