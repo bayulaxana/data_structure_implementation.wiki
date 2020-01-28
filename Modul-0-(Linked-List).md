@@ -75,7 +75,18 @@ Representasi dan Implementasi yang dijelaskan dalam modul ini adalah **Singly Li
 
 Dalam implementasi ini, kompleksitas waktunya adalah :
 
-TABEL
+**Operasi**|**Keterangan**|**Kompleksitas Waktu**
+-----|-----|-----
+pushBack|Memasukkan data baru dari belakang.|O(N)
+pushFront|Memasukkan data baru dari depan.|O(1)
+insertAt|Memasukkan data baru pada posisi tertentu.|O(N)
+popBack|Menghapus node paling belakang.|O(N)
+popFront|Menghapus node paling depan.|O(1)
+remove(x)|Menghapus node pertama dengan data x.|O(N)
+front|Mendapatkan nilai node terdepan.|O(1)
+back|Mendapatkan nilai node paling belakang.|O(N)
+getAt|Mendapatkan nilai node pada posisi tertentu.|O(N)
+isEmpty|Memeriksa apakah list kosong.|O(1)
 
 - ### Representasi Node
 

@@ -27,7 +27,12 @@ Jika kapasitas array sudah penuh, maka akan mengalokasikan array baru dengan uku
 
 Berikut tabel perbandingan antara Static Array dengan Dynamic Array.
 
-TABEL
+**Static Array**|**Dynamic Array**
+-----|-----
+Ukurannya tetap.|Ukuran dapat berubah sesuai dengan banyaknya data.
+Sangat efisien, tidak melibatkan realokasi memori.|Kurang efisien dibandingkan Static Array karena memerlukan alokasi-realokasi memori pada saat run-time.
+Bagus digunakan apabila ukuran data diketahui dan tetap.|Bagus digunakan apabila ukuran data tidak tetap.
+Tidak efisien secara memori.|Sangat efisien secara memori.
 
 ## Operasi Dasar
 
@@ -43,9 +48,19 @@ Secara umum, Dynamic Array mendukung operasi-operasi dasar seperti berikut.
 
 ## Implementasi ADT: **`DynamicArray`**
 
-Implementasi Dynamic Array akan dibawa ke Abstract Data Type dengan nama yang sama, yakni `**DynamicArray**` yang menyimpan tipe data int. Kapasitas awal array adalah 2 dengan faktor pertumbuhan 2 kali lipat.
+Implementasi Dynamic Array akan dibawa ke Abstract Data Type dengan nama yang sama, yakni **`DynamicArray`** yang menyimpan tipe data int. Kapasitas awal array adalah 2 dengan faktor pertumbuhan 2 kali lipat.
 
-TABEL
+Berikut adalah kompleksitas waktu dari implementasi di bawah.
+
+**Operasi**|**Kompleksitas Waktu**
+-----|-----
+isEmpty|O(1)
+pushBack|amortized O(1)
+popBack|O(1)
+back|O(1)
+front|O(1)
+setAt|O(1)
+getAt|O(1)
 
 - ### Struktur DynamicArray
 
