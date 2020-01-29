@@ -36,13 +36,13 @@ Graph|Directed/Undirected Graph
 
 Pada umumnya, struktur data dibedakan berdasarkan bentuk penyimpanannya. Struktur data dikelompokkan menjadi dua jenis, yakni Struktur Data Linear dan Struktur Data Non-Linear.
 
-### Struktur Data Linear
+- ### Struktur Data Linear
 
-Suatu struktur data dianggap linear apabila data-datanya disusun dalam bentuk berupa sekuens linear berurutan (_one after another_). Contoh struktur data linear yang sering kita jumpai adalah **Array**. Contoh lainnya yang akan dibahas berupa **Linked list**, **Stack** dan **Queue**.
+    Suatu struktur data dianggap linear apabila data-datanya disusun dalam bentuk berupa sekuens linear berurutan (_one after another_). Contoh struktur data linear yang sering kita jumpai adalah **Array**. Contoh lainnya yang akan dibahas berupa **Linked list**, **Stack** dan **Queue**.
 
-### Struktur Data Non-Linear
+- ### Struktur Data Non-Linear
 
-Struktur data non-linear berbanding terbalik dengan linear. Dalam struktur data non-linear, data disusun dan dibangun tidak secara berurutan/sekuensial melainkan disusun secara hirarkikal menggunakan aturan tertentu. Contoh struktur data non-linear adalah **Tree** dan **Graf**.
+    Struktur data non-linear berbanding terbalik dengan linear. Dalam struktur data non-linear, data disusun dan dibangun tidak secara berurutan/sekuensial melainkan disusun secara hirarkikal menggunakan aturan tertentu. Contoh struktur data non-linear adalah **Tree** dan **Graf**.
 
 # Notasi "Big-O"
 

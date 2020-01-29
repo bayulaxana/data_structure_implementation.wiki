@@ -32,7 +32,7 @@ Berikut tabel perbandingan antara Static Array dengan Dynamic Array.
 Ukurannya tetap.|Ukuran dapat berubah sesuai dengan banyaknya data.
 Sangat efisien, tidak melibatkan realokasi memori.|Kurang efisien dibandingkan Static Array karena memerlukan alokasi-realokasi memori pada saat run-time.
 Bagus digunakan apabila ukuran data diketahui dan tetap.|Bagus digunakan apabila ukuran data tidak tetap.
-Tidak efisien secara memori.|Sangat efisien secara memori.
+Sangat mungkin wasting memori|Kecil kemungkinan wasting memori
 
 ## Operasi Dasar
 
