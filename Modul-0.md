@@ -23,12 +23,12 @@ Contoh-contoh ADT yang sering dijumpai pada bahasa pemrograman.
 
 **Abstract Data Type**|**Implementasi Struktur Data**
 -----|-----
-List|Dynamic Array
-Stack|Linked List
-Queue|Linked List
+List|Dynamic Array/Linked List
+Stack|Linked List/Dynamic Array
+Queue|Linked List/Dynamic Array
 Bitset|Dynamic/Static Array
 Priority Queue|Linked List
-Set dan Map|Balanced Binary Search Tree (AVL Tree
+Set dan Map|Balanced Binary Search Tree (AVL Tree)
 (Unordered) Set dan Map|Hash Table
 Graph|Directed/Undirected Graph
 
@@ -52,7 +52,7 @@ Kompleksitas dari sebuah algoritma dapat dihitung dengan berbagai faktor. Untuk 
 
 **Kompleksitas**|**Sebutan**|**Contoh**
 -----|-----|-----
-O(1)|Constant Time|Waktu yang dibutuhkan selalu konstan tidak peduli seberapa besar jumlah data. Contohnya Mengakses elemen array.
+O(1)|Constant Time|Waktu yang dibutuhkan selalu konstan tidak peduli seberapa besar jumlah data. Contohnya mengakses elemen array.
 O(N)|Linear Time|Waktu yang dibutuhkan sebanding dengan jumlah data. Contohnya Linear Search.
 O(log N)|Logarithmic Time|Biasanya pada algoritma yang membagi masalah menjadi masalah yang lebih kecil (sub-problem). Contohnya Binary Search.
 O(N log N)|Linearithmic Time|Contohnya pada Merge-Sort.
@@ -60,4 +60,4 @@ O(N<sup>2</sup>)|Quadratic Time|Contohnya pada Bubble-Sort.
 O(2<sup>N</sup>)|Exponential Time|Mencari seluruh subset dari sebuah set memerlukan waktu 2<sup>N</sup>.
 O(N!)|Factorial Time|Mencari seluruh permutasi dari sebuah string dengan panjang N.
 
-
+[**Lanjut ke Dynamic Array >**](https://github.com/bayulaxana/data_structure_implementation/wiki/Modul-0-(Dynamic-Array))

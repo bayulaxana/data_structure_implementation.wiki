@@ -65,6 +65,9 @@ Linked list dapat diilustrasikan sebagai kumpulan node yang saling terhubung sec
 
 ## Variasi Linked List
 
+### Singly-Linked List
+
+### Doubly-Linked List
 
 
 ## Implementasi ADT: **`SinglyList`**
@@ -79,13 +82,13 @@ Dalam implementasi ini, kompleksitas waktunya adalah :
 -----|-----|-----
 pushBack|Memasukkan data baru dari belakang.|O(N)
 pushFront|Memasukkan data baru dari depan.|O(1)
-insertAt|Memasukkan data baru pada posisi tertentu.|O(N)
+insertAt|Memasukkan data baru pada posisi tertentu.|O(N) (Worst-case)
 popBack|Menghapus node paling belakang.|O(N)
 popFront|Menghapus node paling depan.|O(1)
-remove(x)|Menghapus node pertama dengan data x.|O(N)
+remove(x)|Menghapus node pertama dengan data x.|O(N) (Worst-case)
 front|Mendapatkan nilai node terdepan.|O(1)
 back|Mendapatkan nilai node paling belakang.|O(N)
-getAt|Mendapatkan nilai node pada posisi tertentu.|O(N)
+getAt|Mendapatkan nilai node pada posisi tertentu.|O(N) (Worst-case)
 isEmpty|Memeriksa apakah list kosong.|O(1)
 
 - ### Representasi Node

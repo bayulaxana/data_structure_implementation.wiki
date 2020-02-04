@@ -2,7 +2,9 @@
 
 ## Soal 1 (Linked List)
 
-Implementasikanlah fungsi baru bernama **`forEachElement`** untuk Linked List (bisa diterapkan pada Singly atau Doubly). Function **`forEachElement`** akan berfungsi layaknya iterator untuk setiap elemen dari awal hingga akhir pada **`Linked List`** yang mana setiap elemennya dikenakan operasi/fungsi lain untuk tujuan tertentu.
+Implementasikanlah fungsi baru bernama **`forEachElement`** untuk **Linked List** (bisa diterapkan pada Singly Linked List atau Doubly Linked List). Fungsi **`forEachElement`** akan berfungsi layaknya iterator (mengiterasi) untuk setiap elemen dari awal hingga akhir pada **`Linked List`** yang mana setiap elemennya dikenakan operasi/fungsi lain untuk tujuan tertentu.
+
+Misalkan, fungsi **`forEachElement`** untuk mencetak tiap elemen dalam Linked List.
 
 **Contoh Implementasi :**
 
@@ -50,14 +52,14 @@ int main()
 }
 ```
 
-Selain itu, uji fungsi **`forEachElement`** dengan beberapa fungsi berikut:
+Selain itu, ujilah fungsi **`forEachElement`** yang kamu buat dengan beberapa fungsi berikut:
 
 - reverseEach -- yakni untuk membalikkan (reverse) setiap bilangan.
 - sumDigit -- yakni mengganti elemen dengan penjumlahan semua digit setiap bilangan.
 
 ## Soal 2 (DynamicArray)
 
-> Implementasi ini harus mengacu pada github.
+> Implementasi ini harus mengacu pada implementasi github.
 
 Buatlah implementasi fungsi **`dArray_insertAt`** dan **`dArray_removeAt`** yang berguna untuk memasukkan elemen baru pada posisi yang diinginkan dan menghapus elemen pada posisi yang diinginkan. Prototipe fungsinya seperti berikut.
 
@@ -74,4 +76,6 @@ void dArray_removeAt(Dynamic *darray, unsigned index);
 Modifikasilah kode Dynamic Array dan Linked List (SinglyList) yang ada pada github agar menyimpan tipe **string** (asumsikan panjang string maks. adalah 100 karakter).
 
 ## Soal 4
+
+
 
