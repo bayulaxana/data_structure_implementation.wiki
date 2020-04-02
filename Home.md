@@ -1,3 +1,4 @@
+<p><img src="https://img.shields.io/badge/Status-Ready-green"></p>
 ## Modul Struktur Data 2020
 
 **Modul Struktur Data** ini ditulis oleh tim asisten struktur data sebagai penunjang kegiatan Sesi Lab dan Praktikum mata kuliah Struktur Data 2020 - Teknik Informatika ITS.
